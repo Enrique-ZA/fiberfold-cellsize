@@ -1,7 +1,8 @@
 # CellSize — A Non-Scaling Reference Sets Cell Size
 
 **Author:** Enrique Nelson (`enriquenelson@proton.me`, ORCID: [`0009-0003-2916-2513`](https://orcid.org/0009-0003-2916-2513))  
-**Preprint & Archive:** [`pre-draft.pdf`](pre-draft.pdf) | [`pre-draft.md`](pre-draft.md)
+**Preprint & Archive:** [`pre-draft.pdf`](pre-draft.pdf) | [`pre-draft.md`](pre-draft.md)  
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25341234.svg)](https://doi.org/10.5281/zenodo.25341234) [![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25340895.svg)](https://doi.org/10.5281/zenodo.25340895)
 
 This repository packages the complete, self-contained artifacts for **CellSize**: the preprint manuscript, publication figures, integer-state grow-and-divide cellular-automaton experiments, quantitative DnaA/Whi5 calibration scripts, the curated public datasets behind the empirical anchors, and the five-kernel machine-checked Lean 4 formalization (138 public theorems).
 

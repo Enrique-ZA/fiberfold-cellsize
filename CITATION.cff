@@ -30,3 +30,12 @@ keywords:
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-17"
+repository-code: "https://github.com/Enrique-ZA/fiberfold-cellsize"
+doi: "10.5281/zenodo.25340894"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25340894"
+    description: "Software concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25340895"
+    description: "Software version DOI (v1.0.0)"
