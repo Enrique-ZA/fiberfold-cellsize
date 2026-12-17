@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "A Non-Scaling Reference Sets Cell Size: Sizer, Adder and Timer as Regimes of One Automaton"
+message: "If you use this software, data, or Lean 4 formalization, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: Enrique
+    family-names: Nelson
+    email: enriquenelson@proton.me
+    affiliation: Independent researcher
+    orcid: "https://orcid.org/0009-0003-2916-2513"
+abstract: >-
+  Manuscript, publication figures, integer-state grow-and-divide cellular-automaton
+  experiments, quantitative DnaA/Whi5 calibration scripts, curated public datasets,
+  and a five-kernel machine-checked Lean 4 formalization of cell-size control. The
+  formal suite proves that concentration comparators are scale invariant while
+  fixed-count templates are not, the master titration set point V* = S/(a - c), the
+  sizer/adder/timer classification of one return-map family, the reference return
+  map, and the locality obstruction (138 public theorems, axiom closure
+  {propext, Quot.sound, Classical.choice}).
+keywords:
+  - cell size control
+  - nested cellular automata
+  - sizer adder timer
+  - non-scaling reference
+  - DNA titration
+  - DnaA
+  - Whi5
+  - KRP4
+  - Lean 4 formal verification
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"

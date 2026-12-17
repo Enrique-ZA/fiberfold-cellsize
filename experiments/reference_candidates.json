@@ -1,0 +1,276 @@
+{
+ "ecoli_mother_machine_return_map": {
+  "TSB": {
+   "n_cycles": 11112,
+   "slope_division_vs_birth": 1.0604843888369866,
+   "intercept_um": 3.691685068955005,
+   "mean_birth_um": 4.01673911087113,
+   "mean_division_um": 7.9513741900647945,
+   "mean_added_um": 3.9346350791936646,
+   "cv_added": 0.27588697662723155,
+   "r_birth_division": 0.5764190619421258
+  },
+  "glucose": {
+   "n_cycles": 12592,
+   "slope_division_vs_birth": 0.88385203005576,
+   "intercept_um": 2.4441175355740468,
+   "mean_birth_um": 2.1494135165184245,
+   "mean_division_um": 4.3438810355781445,
+   "mean_added_um": 2.1944675190597205,
+   "cv_added": 0.16705215249382346,
+   "r_birth_division": 0.5370257372597638
+  },
+  "glucose_12aa": {
+   "n_cycles": 13313,
+   "slope_division_vs_birth": 1.0013810313189007,
+   "intercept_um": 2.9309848383338926,
+   "mean_birth_um": 2.9209622173815064,
+   "mean_division_um": 5.855980996018929,
+   "mean_added_um": 2.935018778637422,
+   "cv_added": 0.16829734171328373,
+   "r_birth_division": 0.5714779676987084
+  },
+  "glucose_6aa": {
+   "n_cycles": 16842,
+   "slope_division_vs_birth": 0.8549601850636206,
+   "intercept_um": 2.7599374439648243,
+   "mean_birth_um": 2.3770039187744922,
+   "mean_division_um": 4.792181154257214,
+   "mean_added_um": 2.4151772354827217,
+   "cv_added": 0.17209779680521245,
+   "r_birth_division": 0.49906048648713763
+  },
+  "glycerol": {
+   "n_cycles": 11274,
+   "slope_division_vs_birth": 0.7653046973862323,
+   "intercept_um": 2.5522430201882216,
+   "mean_birth_um": 2.1088446868901896,
+   "mean_division_um": 4.166151765123293,
+   "mean_added_um": 2.057307078233103,
+   "cv_added": 0.19251103533156833,
+   "r_birth_division": 0.5111937418346694
+  },
+  "sorbitol": {
+   "n_cycles": 7443,
+   "slope_division_vs_birth": 0.8902071219852183,
+   "intercept_um": 2.4000151324759873,
+   "mean_birth_um": 2.2931035872632,
+   "mean_division_um": 4.441352277307537,
+   "mean_added_um": 2.148248690044337,
+   "cv_added": 0.20958974032696137,
+   "r_birth_division": 0.5764243634025028
+  },
+  "synthetic_rich": {
+   "n_cycles": 10915,
+   "slope_division_vs_birth": 0.8881533341722302,
+   "intercept_um": 3.7040447328712207,
+   "mean_birth_um": 3.423109024278516,
+   "mean_division_um": 6.744290426019239,
+   "mean_added_um": 3.321181401740724,
+   "cv_added": 0.25712824611221685,
+   "r_birth_division": 0.48468126982839155
+  }
+ },
+ "whi5_myo1_budding_yeast": {
+  "glucose_lowglucose_glucose_myo1_whi5": {
+   "whi5_nuc_vs_volume": {
+    "n": 45676,
+    "slope": -0.16066292078666192,
+    "r_loglog": -0.21790973631917285
+   },
+   "myo1_ring_vs_volume": {
+    "n": 45676,
+    "slope": 0.38110153869744073,
+    "r_loglog": 0.34561622720707114
+   },
+   "whi5_vs_myo1_pearson": {
+    "n": 45686,
+    "r": -0.09261912164489473
+   },
+   "n_timepoints": 45676
+  },
+  "palatinose_glucose_palatinose_myo1_whi5": {
+   "whi5_nuc_vs_volume": {
+    "n": 195061,
+    "slope": 0.22836950418028076,
+    "r_loglog": 0.16837205212260273
+   },
+   "myo1_ring_vs_volume": {
+    "n": 195061,
+    "slope": 0.06880333214035234,
+    "r_loglog": 0.057979453622633785
+   },
+   "whi5_vs_myo1_pearson": {
+    "n": 195061,
+    "r": -0.012067689088670229
+   },
+   "n_timepoints": 195061
+  },
+  "etoh_switch_myo1_whi5": {
+   "whi5_nuc_vs_volume": {
+    "n": 50925,
+    "slope": 0.3349241212285799,
+    "r_loglog": 0.21346852556474305
+   },
+   "myo1_ring_vs_volume": {
+    "n": 50925,
+    "slope": -0.29082860143649686,
+    "r_loglog": -0.20955009047378276
+   },
+   "whi5_vs_myo1_pearson": {
+    "n": 50925,
+    "r": -0.025717780205980423
+   },
+   "n_timepoints": 50925
+  },
+  "gal_switch_myo1_whi5": {
+   "whi5_nuc_vs_volume": {
+    "n": 60288,
+    "slope": 0.10756086589428084,
+    "r_loglog": 0.07860605739339444
+   },
+   "myo1_ring_vs_volume": {
+    "n": 60288,
+    "slope": -0.3128221194563131,
+    "r_loglog": -0.25903690430467247
+   },
+   "whi5_vs_myo1_pearson": {
+    "n": 60288,
+    "r": -0.004724133321258549
+   },
+   "n_timepoints": 60288
+  }
+ },
+ "krp4_arabidopsis": {
+  "n_cells": 6513,
+  "n_images": 5,
+  "krp4_amount_vs_cell_volume": {
+   "n": 6261,
+   "slope": 0.21168954757567543,
+   "r_loglog": 0.15025462000583586
+  },
+  "krp4_amount_vs_nuclear_volume": {
+   "n": 6261,
+   "slope": 1.1120716276154914,
+   "r_loglog": 0.9032665231561133
+  },
+  "krp4_intensity_vs_nuclear_volume": {
+   "n": 6261,
+   "slope": 0.11207162761546093,
+   "r_loglog": 0.20753005658938958
+  },
+  "nuclear_vs_cell_volume": {
+   "n": 6261,
+   "slope": 0.464275530175198,
+   "r_loglog": 0.4057149959923344
+  }
+ },
+ "xenopus_embryo_nuclear_volume": {
+  "n_rows": 956,
+  "nuclear_vs_cell_diameter": {
+   "n": 660,
+   "slope": 0.9524060787188275,
+   "r_loglog": 0.8204162025827789
+  },
+  "spindle_vs_cell_diameter": {
+   "n": 223,
+   "slope": 0.47762920674605497,
+   "r_loglog": 0.6692509054540526
+  },
+  "chromosome_vs_cell_diameter": {
+   "n": 296,
+   "slope": 0.46102764892762693,
+   "r_loglog": 0.5762030985845586
+  },
+  "nuclear_vs_chromosome": null
+ },
+ "frog_erythrocytes": {
+  "n_rows": 1825,
+  "n_with_all": 654,
+  "nuclear_area_vs_cell_area": {
+   "n": 961,
+   "slope": 0.9074743792152647,
+   "r_loglog": 0.9366748220925413
+  },
+  "nuclear_area_vs_genome_size": {
+   "n": 679,
+   "slope": 0.6623377284357781,
+   "r_loglog": 0.8959649800045427
+  },
+  "cell_area_vs_genome_size": {
+   "n": 1064,
+   "slope": 0.6571229598268399,
+   "r_loglog": 0.7301083463852226
+  },
+  "partial_nuclear_cell_given_genome": 0.6918217382400768,
+  "partial_nuclear_genome_given_cell": 0.2367596522825653
+ },
+ "allen_institute_hips": {
+  "n_cells": 39200,
+  "nuclear_vs_cell_volume": {
+   "n": 39200,
+   "slope": 0.7313591325466019,
+   "r_loglog": 0.5222409616988016
+  },
+  "nuclear_surface_vs_nuclear_volume": {
+   "n": 39200,
+   "slope": 0.6566630592026669,
+   "r_loglog": 0.9489012596967987
+  },
+  "cv_cell_volume": 0.2967275689579806,
+  "cv_nuclear_volume": 0.34893981497764215
+ },
+ "si2019_initiation": {
+  "conditions": {
+   "MG1655 M9 acetate": {
+    "n": 1554,
+    "mean_init": 2.0019727155727156,
+    "cv_init": 0.12293938564353853,
+    "mean_birth": 1.8831295366795366
+   },
+   "MG1655 MOPS glucose": {
+    "n": 1807,
+    "mean_init": 1.6314770890979524,
+    "cv_init": 0.1099389503319082,
+    "mean_birth": 2.513204593248479
+   },
+   "MG1655_MOPS_glycerol_11aa": {
+    "n": 1491,
+    "mean_init": 1.7731629778672033,
+    "cv_init": 0.11092057491120065,
+    "mean_birth": 2.675132863849765
+   },
+   "MG1655 MOPS glycerol 11aa": {
+    "n": 1491,
+    "mean_init": 1.7731629778672033,
+    "cv_init": 0.11092057491120065,
+    "mean_birth": 2.675132863849765
+   },
+   "NCM3722 MOPS arginine": {
+    "n": 1701,
+    "mean_init": 1.762346031746032,
+    "cv_init": 0.11015189982745607,
+    "mean_birth": 1.4815800117577897
+   },
+   "NCM3722 MOPS glucose 12aa": {
+    "n": 1464,
+    "mean_init": 1.1213204234972678,
+    "cv_init": 0.10262099478155547,
+    "mean_birth": 2.8237909836065573
+   },
+   "NCM3722 MOPS glucose": {
+    "n": 1432,
+    "mean_init": 1.4446879888268156,
+    "cv_init": 0.08371189251419214,
+    "mean_birth": 1.8966247206703908
+   }
+  },
+  "pooled": {
+   "n": 10940,
+   "mean_init": 1.6503540767824496,
+   "cv_init": 0.19225123653051807,
+   "slope_init_vs_birth": -0.12992716518165998,
+   "r_init_birth": -0.2358960116235632
+  }
+ }
+}

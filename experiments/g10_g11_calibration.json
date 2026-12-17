@@ -1,0 +1,464 @@
+{
+ "conversion": "1 molecule in 1 fL = 1.66 nM",
+ "ecoli_dnaa": {
+  "proteome_source": "Schmidt et al. 2016, Table S6/S23",
+  "initiation_source": "Si et al. 2019, initiation size per ori",
+  "S_scenarios": {
+   "oriC_R_boxes": 5,
+   "oriC_10kb": 12,
+   "ChIP_bound_regions": 90,
+   "all_genome_boxes": 775
+  },
+  "rows": [
+   {
+    "condition": "Glucose",
+    "volume_fL": 2.839508,
+    "mu_per_h": 0.58,
+    "DnaA_copies": 66.25008817586333,
+    "FtsZ_copies": 6069.632080912999,
+    "DnaA_nM": 38.742929979325,
+    "FtsZ_uM": 3.5495097015848254,
+    "si_condition": "MG1655_MOPS_glycerol_11aa",
+    "V_star_fL_per_ori": 0.55179203060657,
+    "V_div_fL": 1.5743037149980563,
+    "c_nM": {
+     "oriC_R_boxes": 23.696146272169415,
+     "oriC_10kb": 2.630649082151592,
+     "ChIP_bound_regions": -232.0991767494755,
+     "all_genome_boxes": -2293.5085446297912
+    },
+    "DnaA_per_ori_share": 12.874156608265917,
+    "DnaA_bound_fraction": 0.67,
+    "DnaA_bound_fraction_sd": 0.03,
+    "DnaA_bound_per_ori": 8.625684927538165,
+    "boxes_per_DnaA_cell": 11.698097637888928
+   },
+   {
+    "condition": "LB",
+    "volume_fL": 4.2857,
+    "mu_per_h": 1.9,
+    "DnaA_copies": 134.11645262806078,
+    "FtsZ_copies": 7897.783673953626,
+    "DnaA_nM": 51.96481534863976,
+    "FtsZ_uM": 3.0600784783554116,
+    "si_condition": "NCM3722 MOPS glucose 12aa",
+    "V_star_fL_per_ori": 0.4008025807360134,
+    "V_div_fL": 1.9788041829250296,
+    "c_nM": {
+     "oriC_R_boxes": 31.249641008637788,
+     "oriC_10kb": 2.248396932635025,
+     "ChIP_bound_regions": -320.9083227713957,
+     "all_genome_boxes": -3158.887207351666
+    },
+    "DnaA_per_ori_share": 12.542693219890811,
+    "DnaA_bound_fraction": 0.55,
+    "DnaA_bound_fraction_sd": 0.07,
+    "DnaA_bound_per_ori": 6.898481270939946,
+    "boxes_per_DnaA_cell": 5.7785602348823915
+   },
+   {
+    "condition": "Glycerol + AA",
+    "volume_fL": 3.825863,
+    "mu_per_h": 1.27,
+    "DnaA_copies": 87.97106562536896,
+    "FtsZ_copies": 7611.3624800829,
+    "DnaA_nM": 38.182075848465935,
+    "FtsZ_uM": 3.3035591584431736,
+    "si_condition": "NCM3722 MOPS glucose 12aa",
+    "V_star_fL_per_ori": 0.4008025807360134,
+    "V_div_fL": 1.9788041829250296,
+    "c_nM": {
+     "oriC_R_boxes": 17.466901508463963,
+     "oriC_10kb": -11.5343425675388,
+     "ChIP_bound_regions": -334.69106227156954,
+     "all_genome_boxes": -3172.6699468518395
+    },
+    "DnaA_per_ori_share": 9.215967778445043,
+    "DnaA_bound_fraction": 0.55,
+    "DnaA_bound_fraction_sd": 0.07,
+    "DnaA_bound_per_ori": 5.068782278144774,
+    "boxes_per_DnaA_cell": 8.809714813509167
+   },
+   {
+    "condition": "Acetate",
+    "volume_fL": 2.2953,
+    "mu_per_h": 0.3,
+    "DnaA_copies": 50.54078597599807,
+    "FtsZ_copies": 3181.2552464442483,
+    "DnaA_nM": 36.56382590459498,
+    "FtsZ_uM": 2.301485043076041,
+    "si_condition": "MG1655 M9 acetate",
+    "V_star_fL_per_ori": 0.658595889216134,
+    "V_div_fL": 1.1797201005144982,
+    "c_nM": {
+     "oriC_R_boxes": 23.95716456367594,
+     "oriC_10kb": 6.307838686389289,
+     "ChIP_bound_regions": -190.3560782319477,
+     "all_genome_boxes": -1917.468681937856
+    },
+    "DnaA_per_ori_share": 14.501787949960685,
+    "DnaA_bound_fraction": 0.75,
+    "DnaA_bound_fraction_sd": 0.02,
+    "DnaA_bound_per_ori": 10.876340962470513,
+    "boxes_per_DnaA_cell": 15.33415013308359
+   },
+   {
+    "condition": "Fumarate",
+    "volume_fL": 2.538708,
+    "mu_per_h": 0.42,
+    "DnaA_copies": 75.10927879730615,
+    "FtsZ_copies": 3903.17663057955,
+    "DnaA_nM": 49.12809655548378,
+    "FtsZ_uM": 2.5530219628083746,
+    "si_condition": "NCM3722 MOPS arginine",
+    "V_star_fL_per_ori": 0.4468552918895901,
+    "V_div_fL": 0.7445810730809439,
+    "c_nM": {
+     "oriC_R_boxes": 30.54781903261922,
+     "oriC_10kb": 4.53543050060884,
+     "ChIP_bound_regions": -285.3168988560782,
+     "all_genome_boxes": -2830.8149194885223
+    },
+    "DnaA_per_ori_share": 13.220495898144582,
+    "DnaA_bound_fraction": 0.75,
+    "DnaA_bound_fraction_sd": 0.02,
+    "DnaA_bound_per_ori": 9.915371923608436,
+    "boxes_per_DnaA_cell": 10.318299049195451
+   },
+   {
+    "condition": "Glucosamine",
+    "volume_fL": 2.616452,
+    "mu_per_h": 0.46,
+    "DnaA_copies": 67.8685651367254,
+    "FtsZ_copies": 4422.88258574982,
+    "DnaA_nM": 43.0729873288581,
+    "FtsZ_uM": 2.806995627345908,
+    "si_condition": "NCM3722 MOPS arginine",
+    "V_star_fL_per_ori": 0.4468552918895901,
+    "V_div_fL": 0.7445810730809439,
+    "c_nM": {
+     "oriC_R_boxes": 24.492709805993538,
+     "oriC_10kb": -1.519678726016842,
+     "ChIP_bound_regions": -291.37200808270387,
+     "all_genome_boxes": -2836.870028715148
+    },
+    "DnaA_per_ori_share": 11.591050584646341,
+    "DnaA_bound_fraction": 0.75,
+    "DnaA_bound_fraction_sd": 0.02,
+    "DnaA_bound_per_ori": 8.693287938484756,
+    "boxes_per_DnaA_cell": 11.419130468409268
+   },
+   {
+    "condition": "Glycerol",
+    "volume_fL": 2.635623,
+    "mu_per_h": 0.47,
+    "DnaA_copies": 76.78333204963367,
+    "FtsZ_copies": 4321.305024016022,
+    "DnaA_nM": 48.37631276407833,
+    "FtsZ_uM": 2.7225805107760945,
+    "si_condition": "NCM3722 MOPS arginine",
+    "V_star_fL_per_ori": 0.4468552918895901,
+    "V_div_fL": 0.7445810730809439,
+    "c_nM": {
+     "oriC_R_boxes": 29.79603524121377,
+     "oriC_10kb": 3.7836467092033885,
+     "ChIP_bound_regions": -286.0686826474837,
+     "all_genome_boxes": -2831.566703279928
+    },
+    "DnaA_per_ori_share": 13.018188965301325,
+    "DnaA_bound_fraction": 0.75,
+    "DnaA_bound_fraction_sd": 0.02,
+    "DnaA_bound_per_ori": 9.763641723975994,
+    "boxes_per_DnaA_cell": 10.093336396225038
+   },
+   {
+    "condition": "Pyruvate",
+    "volume_fL": 2.4992,
+    "mu_per_h": 0.4,
+    "DnaA_copies": 58.54305038404653,
+    "FtsZ_copies": 4167.330323795014,
+    "DnaA_nM": 38.89765615966554,
+    "FtsZ_uM": 2.768891968821965,
+    "si_condition": "NCM3722 MOPS arginine",
+    "V_star_fL_per_ori": 0.4468552918895901,
+    "V_div_fL": 0.7445810730809439,
+    "c_nM": {
+     "oriC_R_boxes": 20.317378636800978,
+     "oriC_10kb": -5.695009895209402,
+     "ChIP_bound_regions": -295.54733925189646,
+     "all_genome_boxes": -2841.0453598843405
+    },
+    "DnaA_per_ori_share": 10.467458333654804,
+    "DnaA_bound_fraction": 0.75,
+    "DnaA_bound_fraction_sd": 0.02,
+    "DnaA_bound_per_ori": 7.850593750241103,
+    "boxes_per_DnaA_cell": 13.238121261463922
+   },
+   {
+    "condition": "Stationary phase 1 day",
+    "volume_fL": 1.595847,
+    "mu_per_h": -0.01,
+    "DnaA_copies": 24.886654522078558,
+    "FtsZ_copies": 1453.3537634003915,
+    "DnaA_nM": 25.89550382033498,
+    "FtsZ_uM": 1.512269473546327,
+    "si_condition": "MG1655 M9 acetate",
+    "V_star_fL_per_ori": 0.658595889216134,
+    "V_div_fL": 1.1797201005144982,
+    "c_nM": {
+     "oriC_R_boxes": 13.288842479415942,
+     "oriC_10kb": -4.360483397870709,
+     "ChIP_bound_regions": -201.02440031620768,
+     "all_genome_boxes": -1928.137004022116
+    },
+    "DnaA_per_ori_share": 10.270563759923759,
+    "DnaA_bound_fraction": 0.75,
+    "DnaA_bound_fraction_sd": 0.02,
+    "DnaA_bound_per_ori": 7.702922819942819,
+    "boxes_per_DnaA_cell": 31.14118851581467
+   },
+   {
+    "condition": "Stationary phase 3 days",
+    "volume_fL": 1.595847,
+    "mu_per_h": -0.01,
+    "DnaA_copies": 25.017155222695994,
+    "FtsZ_copies": 1599.153462195392,
+    "DnaA_nM": 26.031294727401143,
+    "FtsZ_uM": 1.6639795659494694,
+    "si_condition": "MG1655 M9 acetate",
+    "V_star_fL_per_ori": 0.658595889216134,
+    "V_div_fL": 1.1797201005144982,
+    "c_nM": {
+     "oriC_R_boxes": 13.424633386482105,
+     "oriC_10kb": -4.2246924908045465,
+     "ChIP_bound_regions": -200.88860940914154,
+     "all_genome_boxes": -1928.0012131150497
+    },
+    "DnaA_per_ori_share": 10.324420567604239,
+    "DnaA_bound_fraction": 0.75,
+    "DnaA_bound_fraction_sd": 0.02,
+    "DnaA_bound_per_ori": 7.743315425703179,
+    "boxes_per_DnaA_cell": 30.978742111209616
+   },
+   {
+    "condition": "42\u00b0C glucose",
+    "volume_fL": 2.9797320000000003,
+    "mu_per_h": 0.66,
+    "DnaA_copies": 105.85413812791498,
+    "FtsZ_copies": 5242.93461655322,
+    "DnaA_nM": 58.99018159466001,
+    "FtsZ_uM": 2.921772077966996,
+    "si_condition": "MG1655_MOPS_glycerol_11aa",
+    "V_star_fL_per_ori": 0.55179203060657,
+    "V_div_fL": 1.5743037149980563,
+    "c_nM": {
+     "oriC_R_boxes": 43.943397887504425,
+     "oriC_10kb": 22.877900697486602,
+     "ChIP_bound_regions": -211.8519251341405,
+     "all_genome_boxes": -2273.261293014456
+    },
+    "DnaA_per_ori_share": 19.602256117567137,
+    "DnaA_bound_fraction": 0.67,
+    "DnaA_bound_fraction_sd": 0.03,
+    "DnaA_bound_per_ori": 13.133511598769983,
+    "boxes_per_DnaA_cell": 7.321395400371442
+   },
+   {
+    "condition": "pH6 glucose",
+    "volume_fL": 2.9279430000000004,
+    "mu_per_h": 0.63,
+    "DnaA_copies": 46.31047714454751,
+    "FtsZ_copies": 5170.827014240272,
+    "DnaA_nM": 26.26429425640549,
+    "FtsZ_uM": 2.932557179816638,
+    "si_condition": "MG1655_MOPS_glycerol_11aa",
+    "V_star_fL_per_ori": 0.55179203060657,
+    "V_div_fL": 1.5743037149980563,
+    "c_nM": {
+     "oriC_R_boxes": 11.217510549249905,
+     "oriC_10kb": -9.847986640767918,
+     "ChIP_bound_regions": -244.577812472395,
+     "all_genome_boxes": -2305.9871803527108
+    },
+    "DnaA_per_ori_share": 8.727544293706885,
+    "DnaA_bound_fraction": 0.67,
+    "DnaA_bound_fraction_sd": 0.03,
+    "DnaA_bound_per_ori": 5.847454676783613,
+    "boxes_per_DnaA_cell": 16.734874002291438
+   },
+   {
+    "condition": "Xylose",
+    "volume_fL": 2.785175,
+    "mu_per_h": 0.55,
+    "DnaA_copies": 73.94287503828292,
+    "FtsZ_copies": 5987.522735140072,
+    "DnaA_nM": 44.08521286462166,
+    "FtsZ_uM": 3.569799175021926,
+    "si_condition": "NCM3722 MOPS arginine",
+    "V_star_fL_per_ori": 0.4468552918895901,
+    "V_div_fL": 0.7445810730809439,
+    "c_nM": {
+     "oriC_R_boxes": 25.5049353417571,
+     "oriC_10kb": -0.5074531902532797,
+     "ChIP_bound_regions": -290.3597825469403,
+     "all_genome_boxes": -2835.8578031793845
+    },
+    "DnaA_per_ori_share": 11.86344305416622,
+    "DnaA_bound_fraction": 0.67,
+    "DnaA_bound_fraction_sd": 0.03,
+    "DnaA_bound_per_ori": 7.948506846291368,
+    "boxes_per_DnaA_cell": 10.481063923992059
+   },
+   {
+    "condition": "Mannose",
+    "volume_fL": 2.635623,
+    "mu_per_h": 0.47,
+    "DnaA_copies": 75.1193646915184,
+    "FtsZ_copies": 4711.824976433945,
+    "DnaA_nM": 47.32795235568438,
+    "FtsZ_uM": 2.9686223906279676,
+    "si_condition": "NCM3722 MOPS arginine",
+    "V_star_fL_per_ori": 0.4468552918895901,
+    "V_div_fL": 0.7445810730809439,
+    "c_nM": {
+     "oriC_R_boxes": 28.747674832819822,
+     "oriC_10kb": 2.7352863008094417,
+     "ChIP_bound_regions": -287.1170430558776,
+     "all_genome_boxes": -2832.6150636883217
+    },
+    "DnaA_per_ori_share": 12.736072509531532,
+    "DnaA_bound_fraction": 0.75,
+    "DnaA_bound_fraction_sd": 0.02,
+    "DnaA_bound_per_ori": 9.552054382148649,
+    "boxes_per_DnaA_cell": 10.316913663774688
+   },
+   {
+    "condition": "Galactose",
+    "volume_fL": 2.2107720000000004,
+    "mu_per_h": 0.26,
+    "DnaA_copies": 46.059810128418846,
+    "FtsZ_copies": 3097.683722164001,
+    "DnaA_nM": 34.596111288205705,
+    "FtsZ_uM": 2.326709782104088,
+    "si_condition": "MG1655 M9 acetate",
+    "V_star_fL_per_ori": 0.658595889216134,
+    "V_div_fL": 1.1797201005144982,
+    "c_nM": {
+     "oriC_R_boxes": 21.989449947286666,
+     "oriC_10kb": 4.340124070000016,
+     "ChIP_bound_regions": -192.32379284833695,
+     "all_genome_boxes": -1919.4363965542452
+    },
+    "DnaA_per_ori_share": 13.721361410698297,
+    "DnaA_bound_fraction": 0.75,
+    "DnaA_bound_fraction_sd": 0.02,
+    "DnaA_bound_per_ori": 10.291021058023723,
+    "boxes_per_DnaA_cell": 16.825948648924758
+   },
+   {
+    "condition": "Succinate",
+    "volume_fL": 2.577792,
+    "mu_per_h": 0.44,
+    "DnaA_copies": 65.89654280062007,
+    "FtsZ_copies": 4362.659884282022,
+    "DnaA_nM": 42.448647413027544,
+    "FtsZ_uM": 2.8102993471321307,
+    "si_condition": "NCM3722 MOPS arginine",
+    "V_star_fL_per_ori": 0.4468552918895901,
+    "V_div_fL": 0.7445810730809439,
+    "c_nM": {
+     "oriC_R_boxes": 23.868369890162985,
+     "oriC_10kb": -2.1440186418473957,
+     "ChIP_bound_regions": -291.9963479985345,
+     "all_genome_boxes": -2837.4943686309784
+    },
+    "DnaA_per_ori_share": 11.42303912328301,
+    "DnaA_bound_fraction": 0.75,
+    "DnaA_bound_fraction_sd": 0.02,
+    "DnaA_bound_per_ori": 8.567279342462257,
+    "boxes_per_DnaA_cell": 11.760859782050774
+   },
+   {
+    "condition": "Fructose",
+    "volume_fL": 2.962575,
+    "mu_per_h": 0.65,
+    "DnaA_copies": 78.55962325117771,
+    "FtsZ_copies": 5162.853252633237,
+    "DnaA_nM": 44.03308726733988,
+    "FtsZ_uM": 2.8938067471989926,
+    "si_condition": "MG1655_MOPS_glycerol_11aa",
+    "V_star_fL_per_ori": 0.55179203060657,
+    "V_div_fL": 1.5743037149980563,
+    "c_nM": {
+     "oriC_R_boxes": 28.986303560184297,
+     "oriC_10kb": 7.920806370166474,
+     "ChIP_bound_regions": -226.80901946146062,
+     "all_genome_boxes": -2288.218387341776
+    },
+    "DnaA_per_ori_share": 14.632059622947759,
+    "DnaA_bound_fraction": 0.67,
+    "DnaA_bound_fraction_sd": 0.03,
+    "DnaA_bound_per_ori": 9.803479947375,
+    "boxes_per_DnaA_cell": 9.865118593072959
+   }
+  ],
+  "literature_abundance_sensitivity": {
+   "DnaA_copies_per_cell": [
+    1000,
+    2500
+   ],
+   "source": "Katayama et al. 1998 Cell 94:431; Fujimitsu et al. 2009 Genes Dev 23:1221; Regev et al. 2012 PLoS ONE 7:e36441 (about 1000-2500 molecules per cell)",
+   "cell_volume_fL": 2.84,
+   "V_star_fL": 0.55,
+   "values": {
+    "1000": {
+     "a_nM": 584.6968546386785,
+     "c_nM": {
+      "oriC_R_boxes": 569.6010449370981,
+      "oriC_10kb": 548.4669113548855,
+      "ChIP_bound_regions": 312.97228001023086,
+      "all_genome_boxes": -1755.153649106287
+     },
+     "boxes_per_DnaA": 0.775
+    },
+    "2500": {
+     "a_nM": 1461.7421365966961,
+     "c_nM": {
+      "oriC_R_boxes": 1446.6463268951156,
+      "oriC_10kb": 1425.512193312903,
+      "ChIP_bound_regions": 1190.0175619682486,
+      "all_genome_boxes": -878.1083671482693
+     },
+     "boxes_per_DnaA": 0.31
+    }
+   }
+  }
+ },
+ "yeast_whi5": {
+  "V_star_fL": 30.0,
+  "V_star_sd_fL": 5.0,
+  "Whi5_copies": 300.0,
+  "Whi5_bound_at_start": 102.1,
+  "Whi5_bound_sd": 32.8,
+  "SBF_copies_small_fL": 50.0,
+  "SBF_copies_large_fL": 125.0,
+  "SBF_bound_small": 39.9,
+  "SBF_bound_large": 99.8,
+  "SBF_bound_sd": 12.4,
+  "SCB_promoters": 200,
+  "SCB_sites_range": [
+   200,
+   400
+  ],
+  "Whi5_free_at_start": 197.9,
+  "a_nM": 16.605390671738462,
+  "c_nM": 10.954022713123473,
+  "a_minus_c_nM": 5.65136795861499,
+  "V_star_from_sites_fL": {
+   "100": 29.373419181978463,
+   "200": 58.746838363956925,
+   "400": 117.49367672791385
+  },
+  "note": "V* for daughter Start; bound Whi5 at <30 fL from Fig 3C; copy numbers Fig 3B."
+ }
+}

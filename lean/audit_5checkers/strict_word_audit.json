@@ -1,0 +1,75 @@
+{
+  "files": {
+    "CellSize.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "sorry": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "Verify.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "sorry": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "Challenge.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "sorry": 138,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "Solution.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "sorry": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "CellSize/SizeControl.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "sorry": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "CellSize/ScaleInvariance.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "sorry": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "CellSize/Locality.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "sorry": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "CellSize/SubQ/SizeDeterminants.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "sorry": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "checks/Corrections.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "sorry": 0,
+      "forbidden_hits": {},
+      "passed": true
+    },
+    "checks/OpenItems.lean": {
+      "line_comments": 0,
+      "block_comments": 0,
+      "sorry": 0,
+      "forbidden_hits": {},
+      "passed": true
+    }
+  },
+  "all_passed": true
+}

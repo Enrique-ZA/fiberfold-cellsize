@@ -1,0 +1,23 @@
+# Lean
+lean/.lake/
+*.olean
+*.ilean
+*.c.dep
+
+# LaTeX / Rxiv build outputs
+MANUSCRIPT/
+*.aux
+*.log
+*.out
+*.toc
+!lean/audit_5checkers/*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+tools/bin/
+
+# OS
+.DS_Store
+__MACOSX/

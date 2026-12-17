@@ -1,0 +1,19 @@
+name = "CellSize"
+version = "0.1.0"
+defaultTargets = ["CellSize"]
+
+[[require]]
+name = "mathlib"
+path = "/home/enrique/.cache/lean/mathlib4"
+
+[[lean_lib]]
+name = "CellSize"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "checks"

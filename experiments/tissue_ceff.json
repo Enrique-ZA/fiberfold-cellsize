@@ -1,0 +1,101 @@
+{
+  "mdck_2d_entries": [
+    [
+      "MDCK-MP",
+      2600.0,
+      "Cadart et al. 2018"
+    ],
+    [
+      "MDCK",
+      2500.0,
+      "This study"
+    ]
+  ],
+  "mdck_3d_entries": [
+    [
+      "MDCK",
+      1024.0,
+      "Engelberg et. al. 2011"
+    ]
+  ],
+  "mdck_2d_mean_fL": 2550.0,
+  "mdck_3d_mean_fL": 1024.0,
+  "ratio_3d_2d": 0.4015686274509804,
+  "ceff_shift_units_3d": 1.490234375,
+  "ceff_shift_nM_3d": 27.6885546875,
+  "histology_organ_volumes_fL": [
+    [
+      "thyroid",
+      488.0845133475602
+    ],
+    [
+      "gallbladder",
+      598.249437508029
+    ],
+    [
+      "duodenum",
+      526.9473980092099
+    ],
+    [
+      "stomach",
+      951.8822629751612
+    ],
+    [
+      "Kidney",
+      786.4125129616395
+    ],
+    [
+      "small intestine",
+      398.2437594937764
+    ],
+    [
+      "mammary",
+      444.1687879498766
+    ],
+    [
+      "salivary gland",
+      980.7143816550118
+    ],
+    [
+      "appendix",
+      605.8216674802522
+    ],
+    [
+      "colon",
+      501.0308655163062
+    ],
+    [
+      "rectum",
+      676.8475244529018
+    ],
+    [
+      "endometrium",
+      673.6341681638122
+    ],
+    [
+      "prostate",
+      822.1941708457796
+    ],
+    [
+      "Fallopian tube",
+      497.4382288232143
+    ],
+    [
+      "Skin - Basal cells",
+      485.8622975877751
+    ]
+  ],
+  "histology_median_fL": 598.249437508029,
+  "histology_q1_fL": 488.0845133475602,
+  "histology_q3_fL": 786.4125129616395,
+  "ceff_shift_units_histology_median": 3.2624361012721836,
+  "ceff_shift_nM_histology_median": 60.61606276163718,
+  "a_minus_c_nM": 18.580000000000002,
+  "formula": "ceff - c_ref = (a - c_ref) * (V_ref / V - 1) at fixed S, a",
+  "provenance": {
+    "mdck_2d": "Cadart et al. 2018 (MDCK-MP 2600 fL) and this study (2500 fL), cell_lines_volume_data_v2.xlsx",
+    "mdck_3d": "Engelberg et al. 2011 MDCK spheroid day 4-10 (1024 fL), cell_lines_volume_data_v2.xlsx",
+    "histology": "histology_dataset.xlsx, mean w^2 h per organ (CDH1), tissue-embedded cells",
+    "ac": "oriC calibration: a = 43.07 nM, c = 24.49 nM (pre-draft \u00a76.1)"
+  }
+}

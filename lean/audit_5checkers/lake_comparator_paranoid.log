@@ -1,0 +1,166 @@
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+⚠ [8976/8977] Replayed Challenge
+warning: Challenge.lean:17:8: declaration uses `sorry`
+warning: Challenge.lean:19:8: declaration uses `sorry`
+warning: Challenge.lean:21:8: declaration uses `sorry`
+warning: Challenge.lean:23:8: declaration uses `sorry`
+warning: Challenge.lean:25:8: declaration uses `sorry`
+warning: Challenge.lean:27:8: declaration uses `sorry`
+warning: Challenge.lean:30:8: declaration uses `sorry`
+warning: Challenge.lean:32:8: declaration uses `sorry`
+warning: Challenge.lean:34:8: declaration uses `sorry`
+warning: Challenge.lean:37:8: declaration uses `sorry`
+warning: Challenge.lean:40:8: declaration uses `sorry`
+warning: Challenge.lean:43:8: declaration uses `sorry`
+warning: Challenge.lean:45:8: declaration uses `sorry`
+warning: Challenge.lean:48:8: declaration uses `sorry`
+warning: Challenge.lean:50:8: declaration uses `sorry`
+warning: Challenge.lean:53:8: declaration uses `sorry`
+warning: Challenge.lean:56:8: declaration uses `sorry`
+warning: Challenge.lean:59:8: declaration uses `sorry`
+warning: Challenge.lean:63:8: declaration uses `sorry`
+warning: Challenge.lean:67:8: declaration uses `sorry`
+warning: Challenge.lean:71:8: declaration uses `sorry`
+warning: Challenge.lean:74:8: declaration uses `sorry`
+warning: Challenge.lean:89:8: declaration uses `sorry`
+warning: Challenge.lean:92:8: declaration uses `sorry`
+warning: Challenge.lean:95:8: declaration uses `sorry`
+warning: Challenge.lean:98:8: declaration uses `sorry`
+warning: Challenge.lean:109:8: declaration uses `sorry`
+warning: Challenge.lean:111:8: declaration uses `sorry`
+warning: Challenge.lean:113:8: declaration uses `sorry`
+warning: Challenge.lean:115:8: declaration uses `sorry`
+warning: Challenge.lean:117:8: declaration uses `sorry`
+warning: Challenge.lean:119:8: declaration uses `sorry`
+warning: Challenge.lean:125:8: declaration uses `sorry`
+warning: Challenge.lean:130:8: declaration uses `sorry`
+warning: Challenge.lean:135:8: declaration uses `sorry`
+warning: Challenge.lean:139:8: declaration uses `sorry`
+warning: Challenge.lean:143:8: declaration uses `sorry`
+warning: Challenge.lean:147:8: declaration uses `sorry`
+warning: Challenge.lean:150:8: declaration uses `sorry`
+warning: Challenge.lean:153:8: declaration uses `sorry`
+warning: Challenge.lean:156:8: declaration uses `sorry`
+warning: Challenge.lean:159:8: declaration uses `sorry`
+warning: Challenge.lean:163:8: declaration uses `sorry`
+warning: Challenge.lean:166:8: declaration uses `sorry`
+warning: Challenge.lean:170:8: declaration uses `sorry`
+warning: Challenge.lean:173:8: declaration uses `sorry`
+warning: Challenge.lean:189:8: declaration uses `sorry`
+warning: Challenge.lean:192:8: declaration uses `sorry`
+warning: Challenge.lean:200:8: declaration uses `sorry`
+warning: Challenge.lean:205:8: declaration uses `sorry`
+warning: Challenge.lean:216:8: declaration uses `sorry`
+warning: Challenge.lean:219:8: declaration uses `sorry`
+warning: Challenge.lean:222:8: declaration uses `sorry`
+warning: Challenge.lean:225:8: declaration uses `sorry`
+warning: Challenge.lean:228:8: declaration uses `sorry`
+warning: Challenge.lean:231:8: declaration uses `sorry`
+warning: Challenge.lean:234:8: declaration uses `sorry`
+warning: Challenge.lean:238:8: declaration uses `sorry`
+warning: Challenge.lean:245:8: declaration uses `sorry`
+warning: Challenge.lean:247:8: declaration uses `sorry`
+warning: Challenge.lean:250:8: declaration uses `sorry`
+warning: Challenge.lean:253:8: declaration uses `sorry`
+warning: Challenge.lean:256:8: declaration uses `sorry`
+warning: Challenge.lean:262:8: declaration uses `sorry`
+warning: Challenge.lean:264:8: declaration uses `sorry`
+warning: Challenge.lean:270:8: declaration uses `sorry`
+warning: Challenge.lean:272:8: declaration uses `sorry`
+warning: Challenge.lean:274:8: declaration uses `sorry`
+warning: Challenge.lean:277:8: declaration uses `sorry`
+warning: Challenge.lean:283:8: declaration uses `sorry`
+warning: Challenge.lean:286:8: declaration uses `sorry`
+warning: Challenge.lean:290:8: declaration uses `sorry`
+warning: Challenge.lean:297:8: declaration uses `sorry`
+warning: Challenge.lean:299:8: declaration uses `sorry`
+warning: Challenge.lean:302:8: declaration uses `sorry`
+warning: Challenge.lean:305:8: declaration uses `sorry`
+warning: Challenge.lean:308:8: declaration uses `sorry`
+warning: Challenge.lean:313:8: declaration uses `sorry`
+warning: Challenge.lean:316:8: declaration uses `sorry`
+warning: Challenge.lean:322:8: declaration uses `sorry`
+warning: Challenge.lean:324:8: declaration uses `sorry`
+warning: Challenge.lean:326:8: declaration uses `sorry`
+warning: Challenge.lean:328:8: declaration uses `sorry`
+warning: Challenge.lean:331:8: declaration uses `sorry`
+warning: Challenge.lean:337:8: declaration uses `sorry`
+warning: Challenge.lean:340:8: declaration uses `sorry`
+warning: Challenge.lean:344:8: declaration uses `sorry`
+warning: Challenge.lean:354:8: declaration uses `sorry`
+warning: Challenge.lean:358:8: declaration uses `sorry`
+warning: Challenge.lean:361:8: declaration uses `sorry`
+warning: Challenge.lean:364:8: declaration uses `sorry`
+warning: Challenge.lean:367:8: declaration uses `sorry`
+warning: Challenge.lean:369:8: declaration uses `sorry`
+warning: Challenge.lean:373:8: declaration uses `sorry`
+warning: Challenge.lean:376:8: declaration uses `sorry`
+warning: Challenge.lean:380:8: declaration uses `sorry`
+warning: Challenge.lean:383:8: declaration uses `sorry`
+warning: Challenge.lean:386:8: declaration uses `sorry`
+warning: Challenge.lean:413:8: declaration uses `sorry`
+warning: Challenge.lean:416:8: declaration uses `sorry`
+warning: Challenge.lean:419:8: declaration uses `sorry`
+warning: Challenge.lean:422:8: declaration uses `sorry`
+warning: Challenge.lean:425:8: declaration uses `sorry`
+warning: Challenge.lean:428:8: declaration uses `sorry`
+warning: Challenge.lean:431:8: declaration uses `sorry`
+warning: Challenge.lean:435:8: declaration uses `sorry`
+warning: Challenge.lean:438:8: declaration uses `sorry`
+warning: Challenge.lean:441:8: declaration uses `sorry`
+warning: Challenge.lean:445:8: declaration uses `sorry`
+warning: Challenge.lean:448:8: declaration uses `sorry`
+warning: Challenge.lean:450:8: declaration uses `sorry`
+warning: Challenge.lean:452:8: declaration uses `sorry`
+warning: Challenge.lean:454:8: declaration uses `sorry`
+warning: Challenge.lean:459:8: declaration uses `sorry`
+warning: Challenge.lean:463:8: declaration uses `sorry`
+warning: Challenge.lean:468:8: declaration uses `sorry`
+warning: Challenge.lean:470:8: declaration uses `sorry`
+warning: Challenge.lean:472:8: declaration uses `sorry`
+warning: Challenge.lean:475:8: declaration uses `sorry`
+warning: Challenge.lean:478:8: declaration uses `sorry`
+warning: Challenge.lean:482:8: declaration uses `sorry`
+warning: Challenge.lean:485:8: declaration uses `sorry`
+warning: Challenge.lean:488:8: declaration uses `sorry`
+warning: Challenge.lean:492:8: declaration uses `sorry`
+warning: Challenge.lean:496:8: declaration uses `sorry`
+warning: Challenge.lean:503:8: declaration uses `sorry`
+warning: Challenge.lean:506:8: declaration uses `sorry`
+warning: Challenge.lean:509:8: declaration uses `sorry`
+warning: Challenge.lean:512:8: declaration uses `sorry`
+warning: Challenge.lean:516:8: declaration uses `sorry`
+warning: Challenge.lean:520:8: declaration uses `sorry`
+warning: Challenge.lean:523:8: declaration uses `sorry`
+warning: Challenge.lean:526:8: declaration uses `sorry`
+warning: Challenge.lean:529:8: declaration uses `sorry`
+warning: Challenge.lean:532:8: declaration uses `sorry`
+warning: Challenge.lean:535:8: declaration uses `sorry`
+warning: Challenge.lean:538:8: declaration uses `sorry`
+warning: Challenge.lean:542:8: declaration uses `sorry`
+Build completed successfully (8977 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, CellSizeChallenge.SizeControl.sizerMap_apply, CellSizeChallenge.SizeControl.adderMap_apply, CellSizeChallenge.SizeControl.timerMap_apply, CellSizeChallenge.SizeControl.sizer_fixed, CellSizeChallenge.SizeControl.sizer_one_step, CellSizeChallenge.SizeControl.sizer_iterate_eq, CellSizeChallenge.SizeControl.adder_fixed, CellSizeChallenge.SizeControl.adder_error, CellSizeChallenge.SizeControl.adder_iterate_error, CellSizeChallenge.SizeControl.adder_iterate_error', CellSizeChallenge.SizeControl.adder_tendsto, CellSizeChallenge.SizeControl.timer_fixed_iff, CellSizeChallenge.SizeControl.timer_no_homeostasis, CellSizeChallenge.SizeControl.timer_critical, CellSizeChallenge.SizeControl.timer_iterate_eq, CellSizeChallenge.SizeControl.timer_collapse, CellSizeChallenge.SizeControl.timer_diverges, CellSizeChallenge.SizeControl.contraction_iterate_error, CellSizeChallenge.SizeControl.contraction_at_fixedPoint, CellSizeChallenge.SizeControl.contraction_fixed_unique, CellSizeChallenge.SizeControl.adder_contraction, CellSizeChallenge.SizeControl.sizer_contraction, CellSizeChallenge.SizeControl.AffineMap.slope_comp, CellSizeChallenge.SizeControl.AffineMap.toFun_comp, CellSizeChallenge.SizeControl.sizer_theorem, CellSizeChallenge.SizeControl.multistage_sizer_theorem, CellSizeChallenge.SizeControl.sizerAffine_slope, CellSizeChallenge.SizeControl.adderAffine_slope, CellSizeChallenge.SizeControl.timerAffine_slope, CellSizeChallenge.SizeControl.sizerAffine_toFun, CellSizeChallenge.SizeControl.adderAffine_toFun, CellSizeChallenge.SizeControl.timerAffine_toFun, CellSizeChallenge.Readout.pure_size_readout_sizer, CellSizeChallenge.Readout.size_independent_readout_timer, CellSizeChallenge.Readout.homogeneous_growth_return_map, CellSizeChallenge.Readout.template_surplus_law, CellSizeChallenge.Readout.template_surplus_strictMono, CellSizeChallenge.Readout.template_doubling, CellSizeChallenge.Readout.no_template_readout_constant, CellSizeChallenge.Readout.dna_yardstick, CellSizeChallenge.Readout.dna_doubling_doubles_target, CellSizeChallenge.Readout.adder_added_size, CellSizeChallenge.Readout.adder_return_map, CellSizeChallenge.Readout.reference_return_map, CellSizeChallenge.Readout.reference_slope_adder, CellSizeChallenge.Readout.reference_slope_sizer, CellSizeChallenge.Local.Ball.mono, CellSizeChallenge.Local.Ball.self, CellSizeChallenge.Local.local_rule_blind_to_outside, CellSizeChallenge.Local.local_rule_congruence, CellSizeChallenge.SubQ.concentration_scale_invariant, CellSizeChallenge.SubQ.fixed_count_scales, CellSizeChallenge.SubQ.titration_setpoint, CellSizeChallenge.SubQ.titration_zero_c, CellSizeChallenge.SubQ.titration_strictMono_sites, CellSizeChallenge.SubQ.titration_ploidy, CellSizeChallenge.SubQ.titration_strictMono_critical, CellSizeChallenge.SubQ.titration_strictAnti_production, CellSizeChallenge.SubQ.adder_fixed, CellSizeChallenge.SubQ.adder_error_halves, CellSizeChallenge.SubQ.adder_error_iterate, CellSizeChallenge.SubQ.adder_orbit, CellSizeChallenge.SubQ.adder_tendsto, CellSizeChallenge.SubQ.sizer_one_step, CellSizeChallenge.SubQ.sizer_iterate_succ, CellSizeChallenge.SubQ.timerMap_eq, CellSizeChallenge.SubQ.timer_neutral, CellSizeChallenge.SubQ.timer_expands, CellSizeChallenge.SubQ.timer_iterate, CellSizeChallenge.SubQ.asymAdder_fixed, CellSizeChallenge.SubQ.asymAdder_error, CellSizeChallenge.SubQ.asymAdder_error_iterate, CellSizeChallenge.SubQ.quad_fixed, CellSizeChallenge.SubQ.quad_error, CellSizeChallenge.SubQ.quad_error_iterate, CellSizeChallenge.SubQ.growth_law, CellSizeChallenge.SubQ.titration_growth_law, CellSizeChallenge.SubQ.adder_stationary_variance, CellSizeChallenge.SubQ.geometric_sensor, CellSizeChallenge.SubQ.adderStep_ge, CellSizeChallenge.SubQ.adderStep_le, CellSizeChallenge.SubQ.adderStep_sub, CellSizeChallenge.SubQ.adderStep_error, CellSizeChallenge.SubQ.adderStep_stabilizes, CellSizeChallenge.SubQ.powAdder_fixed, CellSizeChallenge.SubQ.powAdder_error, CellSizeChallenge.SubQ.powAdder_error_iterate, CellSizeChallenge.Checks.adder_increment_half_threshold, CellSizeChallenge.Checks.static_reference_multiplier, CellSizeChallenge.Checks.static_and_return_multipliers_not_identical, CellSizeChallenge.Checks.asymAdder_half_eq_adder, CellSizeChallenge.Checks.adder_fixed_point_is_Delta, CellSizeChallenge.Checks.template_linear_reference, CellSizeChallenge.Checks.template_linear_marginal, CellSizeChallenge.Checks.powAdder_fixed_real, CellSizeChallenge.Checks.amir_value_at_v0, CellSizeChallenge.Checks.amir_deriv_at_v0, CellSizeChallenge.Checks.powAdder_deriv_real, CellSizeChallenge.Closure.inferred_c_eq, CellSizeChallenge.Closure.c_sensitivity, CellSizeChallenge.Closure.geometric_deriv, CellSizeChallenge.Closure.geometric_elasticity, CellSizeChallenge.Closure.geometric_strictMono, CellSizeChallenge.Closure.tissue_setpoint, CellSizeChallenge.Closure.tissue_threshold_strictMono, CellSizeChallenge.Closure.tissue_deriv, CellSizeChallenge.Closure.stationary_variance, CellSizeChallenge.Closure.quadratic_noise_variance, CellSizeChallenge.Closure.multiplicative_noise_contraction, CellSizeChallenge.Closure.uniform_sq_integral, CellSizeChallenge.Closure.uniform_variance, CellSizeChallenge.Closure.uniform_mean_integral, CellSizeChallenge.Closure.lineage_moment_identity, CellSizeChallenge.Closure.lineage_mean_symmetric, CellSizeChallenge.Closure.lineage_log_variance_symmetric, CellSizeChallenge.Closure.lineageCDF_at_half, CellSizeChallenge.Closure.lineageCDF_at_self, CellSizeChallenge.Closure.lineageCDF_hasDerivAt, CellSizeChallenge.Closure.lineageCDF_strictMono, CellSizeChallenge.Closure.kernel_density_normalized, CellSizeChallenge.Closure.kernel_density_nonneg, CellSizeChallenge.Closure.kernel_inner_moment, CellSizeChallenge.Closure.lineageCDF_mixture_strictMono, CellSizeChallenge.Closure.mixture_variance, CellSizeChallenge.Closure.lineage_log_variance_mixture, CellSizeChallenge.Closure.asymAdder_complement_fixed, CellSizeChallenge.Closure.asymAdder_mean_ge, CellSizeChallenge.Closure.asym_second_moment_multiplier_lower, CellSizeChallenge.Closure.asym_stationary_second_moment, CellSizeChallenge.Closure.asym_population_composition, CellSizeChallenge.Closure.asym_population_geometric_mean, CellSizeChallenge.Closure.CAStep_template, CellSizeChallenge.Closure.CAStep_accumulator, CellSizeChallenge.Closure.CAStep_volume, CellSizeChallenge.Closure.thresholdSignal_nonneg_iff, CellSizeChallenge.Closure.titration_threshold_iff, CellSizeChallenge.Closure.titration_threshold_exact, CellSizeChallenge.Closure.titration_reaches, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (8984 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, CellSizeChallenge.SizeControl.sizerMap_apply, CellSizeChallenge.SizeControl.adderMap_apply, CellSizeChallenge.SizeControl.timerMap_apply, CellSizeChallenge.SizeControl.sizer_fixed, CellSizeChallenge.SizeControl.sizer_one_step, CellSizeChallenge.SizeControl.sizer_iterate_eq, CellSizeChallenge.SizeControl.adder_fixed, CellSizeChallenge.SizeControl.adder_error, CellSizeChallenge.SizeControl.adder_iterate_error, CellSizeChallenge.SizeControl.adder_iterate_error', CellSizeChallenge.SizeControl.adder_tendsto, CellSizeChallenge.SizeControl.timer_fixed_iff, CellSizeChallenge.SizeControl.timer_no_homeostasis, CellSizeChallenge.SizeControl.timer_critical, CellSizeChallenge.SizeControl.timer_iterate_eq, CellSizeChallenge.SizeControl.timer_collapse, CellSizeChallenge.SizeControl.timer_diverges, CellSizeChallenge.SizeControl.contraction_iterate_error, CellSizeChallenge.SizeControl.contraction_at_fixedPoint, CellSizeChallenge.SizeControl.contraction_fixed_unique, CellSizeChallenge.SizeControl.adder_contraction, CellSizeChallenge.SizeControl.sizer_contraction, CellSizeChallenge.SizeControl.AffineMap.slope_comp, CellSizeChallenge.SizeControl.AffineMap.toFun_comp, CellSizeChallenge.SizeControl.sizer_theorem, CellSizeChallenge.SizeControl.multistage_sizer_theorem, CellSizeChallenge.SizeControl.sizerAffine_slope, CellSizeChallenge.SizeControl.adderAffine_slope, CellSizeChallenge.SizeControl.timerAffine_slope, CellSizeChallenge.SizeControl.sizerAffine_toFun, CellSizeChallenge.SizeControl.adderAffine_toFun, CellSizeChallenge.SizeControl.timerAffine_toFun, CellSizeChallenge.Readout.pure_size_readout_sizer, CellSizeChallenge.Readout.size_independent_readout_timer, CellSizeChallenge.Readout.homogeneous_growth_return_map, CellSizeChallenge.Readout.template_surplus_law, CellSizeChallenge.Readout.template_surplus_strictMono, CellSizeChallenge.Readout.template_doubling, CellSizeChallenge.Readout.no_template_readout_constant, CellSizeChallenge.Readout.dna_yardstick, CellSizeChallenge.Readout.dna_doubling_doubles_target, CellSizeChallenge.Readout.adder_added_size, CellSizeChallenge.Readout.adder_return_map, CellSizeChallenge.Readout.reference_return_map, CellSizeChallenge.Readout.reference_slope_adder, CellSizeChallenge.Readout.reference_slope_sizer, CellSizeChallenge.Local.Ball.mono, CellSizeChallenge.Local.Ball.self, CellSizeChallenge.Local.local_rule_blind_to_outside, CellSizeChallenge.Local.local_rule_congruence, CellSizeChallenge.SubQ.concentration_scale_invariant, CellSizeChallenge.SubQ.fixed_count_scales, CellSizeChallenge.SubQ.titration_setpoint, CellSizeChallenge.SubQ.titration_zero_c, CellSizeChallenge.SubQ.titration_strictMono_sites, CellSizeChallenge.SubQ.titration_ploidy, CellSizeChallenge.SubQ.titration_strictMono_critical, CellSizeChallenge.SubQ.titration_strictAnti_production, CellSizeChallenge.SubQ.adder_fixed, CellSizeChallenge.SubQ.adder_error_halves, CellSizeChallenge.SubQ.adder_error_iterate, CellSizeChallenge.SubQ.adder_orbit, CellSizeChallenge.SubQ.adder_tendsto, CellSizeChallenge.SubQ.sizer_one_step, CellSizeChallenge.SubQ.sizer_iterate_succ, CellSizeChallenge.SubQ.timerMap_eq, CellSizeChallenge.SubQ.timer_neutral, CellSizeChallenge.SubQ.timer_expands, CellSizeChallenge.SubQ.timer_iterate, CellSizeChallenge.SubQ.asymAdder_fixed, CellSizeChallenge.SubQ.asymAdder_error, CellSizeChallenge.SubQ.asymAdder_error_iterate, CellSizeChallenge.SubQ.quad_fixed, CellSizeChallenge.SubQ.quad_error, CellSizeChallenge.SubQ.quad_error_iterate, CellSizeChallenge.SubQ.growth_law, CellSizeChallenge.SubQ.titration_growth_law, CellSizeChallenge.SubQ.adder_stationary_variance, CellSizeChallenge.SubQ.geometric_sensor, CellSizeChallenge.SubQ.adderStep_ge, CellSizeChallenge.SubQ.adderStep_le, CellSizeChallenge.SubQ.adderStep_sub, CellSizeChallenge.SubQ.adderStep_error, CellSizeChallenge.SubQ.adderStep_stabilizes, CellSizeChallenge.SubQ.powAdder_fixed, CellSizeChallenge.SubQ.powAdder_error, CellSizeChallenge.SubQ.powAdder_error_iterate, CellSizeChallenge.Checks.adder_increment_half_threshold, CellSizeChallenge.Checks.static_reference_multiplier, CellSizeChallenge.Checks.static_and_return_multipliers_not_identical, CellSizeChallenge.Checks.asymAdder_half_eq_adder, CellSizeChallenge.Checks.adder_fixed_point_is_Delta, CellSizeChallenge.Checks.template_linear_reference, CellSizeChallenge.Checks.template_linear_marginal, CellSizeChallenge.Checks.powAdder_fixed_real, CellSizeChallenge.Checks.amir_value_at_v0, CellSizeChallenge.Checks.amir_deriv_at_v0, CellSizeChallenge.Checks.powAdder_deriv_real, CellSizeChallenge.Closure.inferred_c_eq, CellSizeChallenge.Closure.c_sensitivity, CellSizeChallenge.Closure.geometric_deriv, CellSizeChallenge.Closure.geometric_elasticity, CellSizeChallenge.Closure.geometric_strictMono, CellSizeChallenge.Closure.tissue_setpoint, CellSizeChallenge.Closure.tissue_threshold_strictMono, CellSizeChallenge.Closure.tissue_deriv, CellSizeChallenge.Closure.stationary_variance, CellSizeChallenge.Closure.quadratic_noise_variance, CellSizeChallenge.Closure.multiplicative_noise_contraction, CellSizeChallenge.Closure.uniform_sq_integral, CellSizeChallenge.Closure.uniform_variance, CellSizeChallenge.Closure.uniform_mean_integral, CellSizeChallenge.Closure.lineage_moment_identity, CellSizeChallenge.Closure.lineage_mean_symmetric, CellSizeChallenge.Closure.lineage_log_variance_symmetric, CellSizeChallenge.Closure.lineageCDF_at_half, CellSizeChallenge.Closure.lineageCDF_at_self, CellSizeChallenge.Closure.lineageCDF_hasDerivAt, CellSizeChallenge.Closure.lineageCDF_strictMono, CellSizeChallenge.Closure.kernel_density_normalized, CellSizeChallenge.Closure.kernel_density_nonneg, CellSizeChallenge.Closure.kernel_inner_moment, CellSizeChallenge.Closure.lineageCDF_mixture_strictMono, CellSizeChallenge.Closure.mixture_variance, CellSizeChallenge.Closure.lineage_log_variance_mixture, CellSizeChallenge.Closure.asymAdder_complement_fixed, CellSizeChallenge.Closure.asymAdder_mean_ge, CellSizeChallenge.Closure.asym_second_moment_multiplier_lower, CellSizeChallenge.Closure.asym_stationary_second_moment, CellSizeChallenge.Closure.asym_population_composition, CellSizeChallenge.Closure.asym_population_geometric_mean, CellSizeChallenge.Closure.CAStep_template, CellSizeChallenge.Closure.CAStep_accumulator, CellSizeChallenge.Closure.CAStep_volume, CellSizeChallenge.Closure.thresholdSignal_nonneg_iff, CellSizeChallenge.Closure.titration_threshold_iff, CellSizeChallenge.Closure.titration_threshold_exact, CellSizeChallenge.Closure.titration_reaches, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 41534 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 41533 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 41533 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMP_EXIT=0
